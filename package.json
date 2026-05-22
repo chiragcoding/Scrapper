@@ -1,0 +1,13 @@
+{
+  "name": "livcheers-scraper",
+  "version": "1.0.0",
+  "description": "Full scraper for livcheers.com Delhi liquor data with images and descriptions",
+  "main": "scraper.js",
+  "scripts": {
+    "scrape": "node scraper.js",
+    "install-browser": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "1.44.0"
+  }
+}

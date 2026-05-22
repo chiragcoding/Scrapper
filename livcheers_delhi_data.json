@@ -1,0 +1,2595 @@
+{
+  "source": "https://www.livcheers.com/delhi",
+  "city": "Delhi",
+  "disclaimer": "Prices aggregated from multiple public sources. Actual prices may vary.",
+  "scraped_date": "2026-05-22",
+  "categories": {
+    "single_malts": {
+      "name": "Single Malts",
+      "total_available": 259,
+      "url": "https://www.livcheers.com/delhi/category/single-malts",
+      "products": [
+        {
+          "name": "Paul John Nirvana",
+          "brand": "Paul John",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 2300,
+          "type": "Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Glen Flagler Single Malt Scotch",
+          "brand": "Glen Flagler",
+          "volume": "750ML",
+          "rating": 5.0,
+          "price_inr": 2900,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Glenmaster Classic",
+          "brand": "Glenmaster",
+          "volume": "750ML",
+          "rating": 4.0,
+          "price_inr": 3265,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Godawan 02 Fruit And Spicy",
+          "brand": "Godawan",
+          "volume": "700ML",
+          "rating": 4.6,
+          "price_inr": 3410,
+          "type": "Indian",
+          "origin": "India"
+        },
+        {
+          "name": "The Ardmore Highland Single Malt",
+          "brand": "Ardmore",
+          "volume": "700ML",
+          "rating": 4.5,
+          "price_inr": 3500,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Rampur 1943 Virasat",
+          "brand": "Rampur 1943 Virasat",
+          "volume": "750ML",
+          "rating": 4.8,
+          "price_inr": 3700,
+          "type": "Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Indri Trini",
+          "brand": "Indri",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 3700,
+          "type": "Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Paul John Brilliance",
+          "brand": "Paul John",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 3700,
+          "type": "Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Doaab India Craft Single Malt",
+          "brand": "DOAAB",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 3700,
+          "type": "Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Speyburn Speyside",
+          "brand": "Speyburn",
+          "volume": "750ML",
+          "rating": 4.3,
+          "price_inr": 3830,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Aberfeldy 12 Year",
+          "brand": "Aberfeldy",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 3950,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Glengrant 10 Yr",
+          "brand": "Glengrant",
+          "volume": "750ML",
+          "rating": 4.3,
+          "price_inr": 3970,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Amrut Fusion Single Malt",
+          "brand": "Amrut",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 4290,
+          "type": "Indian",
+          "origin": "India"
+        },
+        {
+          "name": "The Glengrant 12Yrs",
+          "brand": "Glengrant",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 4440,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Glenmorangie The Original",
+          "brand": "Glenmorangie",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 4700,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Laphroaig 10 Yrs",
+          "brand": "Laphroaig",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 4760,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Old Pulteney 12 Yrs",
+          "brand": "Old Pulteney",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 4870,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Barrhead One Speyside Single Malt",
+          "brand": "Barrhead One",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 4970,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Laphroaig Select Single Malt Whisky",
+          "brand": "Laphroaig",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 5020,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Balblair 12 Yrs",
+          "brand": "Balblair",
+          "volume": "700ML",
+          "rating": 4.6,
+          "price_inr": 5150,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Singleton 12 Yrs",
+          "brand": "Singleton",
+          "volume": "700ML",
+          "rating": 4.6,
+          "price_inr": 5165,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "The Glenfiddich 12 Yrs",
+          "brand": "Glenfiddich",
+          "volume": "700ML",
+          "rating": 4.6,
+          "price_inr": 5190,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Aultmore Speyside Single Malt 12Y",
+          "brand": "Aultmore",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 5295,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Tamnavulin Scotch",
+          "brand": "Tamnavulin",
+          "volume": "700ML",
+          "rating": 4.5,
+          "price_inr": 5490,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Jura 10 Yrs Single Malt",
+          "brand": "Jura",
+          "volume": "700ML",
+          "rating": 4.3,
+          "price_inr": 5515,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Singleton 15Yrs",
+          "brand": "Singleton",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 6345,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Glenfiddich 15 Years",
+          "brand": "Glenfiddich",
+          "volume": "700ML",
+          "rating": 4.5,
+          "price_inr": 6375,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Jura Aged 12 Years Single Malt Scotch Whisky",
+          "brand": "Jura",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 6895,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Talisker Storm",
+          "brand": "Talisker",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 7165,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Rampur Single Malt Double Cask",
+          "brand": "Rampur",
+          "volume": "750ML",
+          "rating": 4.8,
+          "price_inr": 7210,
+          "type": "Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Tomintoul Speyside Glenlivet Single Malt",
+          "brand": "Tomintoul",
+          "volume": "1000ML",
+          "rating": 4.3,
+          "price_inr": 7860,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "The Macallan 12 Year Old Double Cask",
+          "brand": "Macallan",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 7990,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Royal Brackla 12 Year",
+          "brand": "Royal Brackla",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 8100,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Balvenie 12 Yrs",
+          "brand": "Balvenie",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 8270,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Rampur Single Malt Asava",
+          "brand": "Rampur",
+          "volume": "750ML",
+          "rating": 4.2,
+          "price_inr": 8470,
+          "type": "Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Bruichladdich Classic Laddie",
+          "brand": "Bruichladdich",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 10145,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Balvenie 14 Yrs",
+          "brand": "Balvenie",
+          "volume": "700ML",
+          "rating": 4.5,
+          "price_inr": 10245,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "The Irishman Single Malt Irish Whiskey",
+          "brand": "Irishman",
+          "volume": "700ML",
+          "rating": 4.0,
+          "price_inr": 11290,
+          "type": "Irish",
+          "origin": "Ireland"
+        },
+        {
+          "name": "Dalmore 15 Yrs",
+          "brand": "Dalmore",
+          "volume": "700ML",
+          "rating": 4.6,
+          "price_inr": 11370,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Macallan 12 Years",
+          "brand": "Macallan",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 12540,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "The Dalmore Port Wood Reserve",
+          "brand": "Dalmore",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 12590,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Jura 18 Years Single Malt Scotch Whisky",
+          "brand": "Jura",
+          "volume": "700ML",
+          "rating": 4.6,
+          "price_inr": 12615,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Glenfiddich 18",
+          "brand": "Glenfiddich",
+          "volume": "700ML",
+          "rating": 4.7,
+          "price_inr": 13265,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Singleton 18Yrs",
+          "brand": "Singleton",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 13320,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Glenmorangie 18",
+          "brand": "Glenmorangie",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 13460,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "The Macallan Classic Cut Scotch",
+          "brand": "Macallan",
+          "volume": "750ML",
+          "rating": 4.0,
+          "price_inr": 15000,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "The Macallan A Night On Earth Scotch",
+          "brand": "Macallan",
+          "volume": "750ML",
+          "rating": 3.0,
+          "price_inr": 15670,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Macallan The Harmony Collection",
+          "brand": "Macallan",
+          "volume": "700ML",
+          "rating": 4.3,
+          "price_inr": 22420,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Macallan 15 Yr",
+          "brand": "Macallan",
+          "volume": "750ML",
+          "rating": 4.2,
+          "price_inr": 25470,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Glenfiddich 21 Yrs",
+          "brand": "Glenfiddich",
+          "volume": "700ML",
+          "rating": 4.5,
+          "price_inr": 29755,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "The Macallan Rare Cask Black",
+          "brand": "Macallan",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 36255,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "The Macallan 18Yrs Double Cask",
+          "brand": "Macallan",
+          "volume": "750ML",
+          "rating": 4.1,
+          "price_inr": 64960,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "The Macallan 18 Years Sherry Casks",
+          "brand": "Macallan",
+          "volume": "700ML",
+          "rating": 4.7,
+          "price_inr": 66000,
+          "type": "Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Glenfiddich 26 Years",
+          "brand": "Glenfiddich",
+          "volume": "700ML",
+          "rating": 4.5,
+          "price_inr": 98535,
+          "type": "Scotch",
+          "origin": "Scotland"
+        }
+      ]
+    },
+    "gin": {
+      "name": "Gin",
+      "total_available": 289,
+      "url": "https://www.livcheers.com/delhi/category/gin",
+      "products": [
+        {
+          "name": "Blue Moon Indian Dry Gin",
+          "brand": "Blue Moon",
+          "volume": "375ML",
+          "rating": 4.6,
+          "price_inr": 520,
+          "type": "Compound",
+          "origin": "India"
+        },
+        {
+          "name": "Blue Moon Dry Gin",
+          "brand": "Blue Moon",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 1040,
+          "type": "London Dry",
+          "origin": "India"
+        },
+        {
+          "name": "Greater Than London Gin",
+          "brand": "Greater Than",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 1100,
+          "type": "London Dry",
+          "origin": "India"
+        },
+        {
+          "name": "Iq London Dry Gin",
+          "brand": "Iq London",
+          "volume": "750ML",
+          "rating": 4.3,
+          "price_inr": 1200,
+          "type": "London Dry",
+          "origin": "India"
+        },
+        {
+          "name": "Samsara Contemporary Indian Gin",
+          "brand": "Samsara",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 1430,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "Zoya Special Batch Dry Gin",
+          "brand": "Zoya",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 1500,
+          "type": "London Dry",
+          "origin": "India"
+        },
+        {
+          "name": "Ginebra Premium Gin",
+          "brand": "Ginebra",
+          "volume": "750ML",
+          "rating": 4.1,
+          "price_inr": 1640,
+          "type": "London Dry",
+          "origin": "Spain"
+        },
+        {
+          "name": "Nicobar Indian Dry Gin",
+          "brand": "Nicobar",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 1700,
+          "type": "London Dry",
+          "origin": "India"
+        },
+        {
+          "name": "Tanqueray",
+          "brand": "Tanqueray",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 1790,
+          "type": "London Dry",
+          "origin": "England"
+        },
+        {
+          "name": "Terai Indian Craft Gin",
+          "brand": "Terai",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 1800,
+          "type": "London Dry",
+          "origin": "India"
+        },
+        {
+          "name": "Happiness Joy Of Pink Gin",
+          "brand": "Happiness",
+          "volume": "750ML",
+          "rating": 4.3,
+          "price_inr": 1880,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "Bombay Sapphire",
+          "brand": "Bombay Sapphire",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 1880,
+          "type": "London Dry",
+          "origin": "England"
+        },
+        {
+          "name": "Happiness Joy Of Citrus Gin",
+          "brand": "Happiness",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 1880,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "Happiness Joy Of Juniper Gin",
+          "brand": "Happiness",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 1880,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "Chambal Indian Dry Gin",
+          "brand": "Chambal",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 1950,
+          "type": "London Dry",
+          "origin": "India"
+        },
+        {
+          "name": "Samsara Pink Gin",
+          "brand": "Samsara",
+          "volume": "750ML",
+          "rating": 4.2,
+          "price_inr": 2000,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "Batch Garam Masala Gin",
+          "brand": "Batch",
+          "volume": "700ML",
+          "rating": 2.0,
+          "price_inr": 2095,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "Bombay Sapphire Sunset Edition",
+          "brand": "Bombay Sapphire",
+          "volume": "750ML",
+          "rating": 4.3,
+          "price_inr": 2360,
+          "type": "Distilled",
+          "origin": "United Kingdom"
+        },
+        {
+          "name": "Bull Dog",
+          "brand": "Bull Dog",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 2450,
+          "type": "London Dry",
+          "origin": "England"
+        },
+        {
+          "name": "Hapusa Dry Gin",
+          "brand": "Hapusa",
+          "volume": "750ML",
+          "rating": 4.3,
+          "price_inr": 3000,
+          "type": "London Dry",
+          "origin": "India"
+        },
+        {
+          "name": "Jamun The Himalayan Juniper Dry Gin",
+          "brand": "Jamun",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 3030,
+          "type": "Compound",
+          "origin": "India"
+        },
+        {
+          "name": "Kumaon & I Himalayan Gin",
+          "brand": "Kumaon & I",
+          "volume": "700ML",
+          "rating": 4.5,
+          "price_inr": 3125,
+          "type": "Compound",
+          "origin": "India"
+        },
+        {
+          "name": "Queen Sea Gin",
+          "brand": "Queen Sea",
+          "volume": "750ML",
+          "rating": 4.0,
+          "price_inr": 3155,
+          "type": "Flavored",
+          "origin": "United Kingdom"
+        },
+        {
+          "name": "Tenjaku Gin",
+          "brand": "Tenjaku",
+          "volume": "700ML",
+          "rating": 4.3,
+          "price_inr": 3205,
+          "type": "Japanese",
+          "origin": "Japan"
+        },
+        {
+          "name": "Jaisalmer Gold Gin",
+          "brand": "Jaisalmer",
+          "volume": "500ML",
+          "rating": 4.0,
+          "price_inr": 3375,
+          "type": "Distilled",
+          "origin": "India"
+        },
+        {
+          "name": "Cherrapunji Eastern Craft Gin",
+          "brand": "Cherrapunji",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 3400,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "Jaisalmer Gin",
+          "brand": "Jaisalmer",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 3440,
+          "type": "London Dry",
+          "origin": "India"
+        },
+        {
+          "name": "Mohulo Hand Crafted Gin",
+          "brand": "Mohulo",
+          "volume": "750ML",
+          "rating": 4.0,
+          "price_inr": 3500,
+          "type": "London Dry",
+          "origin": "India"
+        },
+        {
+          "name": "Caorunn Scottish Gin",
+          "brand": "Caorunn",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 3790,
+          "type": "London Dry",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Hendricks Gin",
+          "brand": "Hendricks",
+          "volume": "700ML",
+          "rating": 4.3,
+          "price_inr": 3955,
+          "type": "London Dry",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Crafters London Dry Gin",
+          "brand": "Crafters",
+          "volume": "700ML",
+          "rating": 4.1,
+          "price_inr": 4250,
+          "type": "London Dry",
+          "origin": "Latvia"
+        },
+        {
+          "name": "Cambridge English Dry Gin",
+          "brand": "Cambridge",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 4350,
+          "type": "London Dry",
+          "origin": "England"
+        },
+        {
+          "name": "Bombay Sapphire Premier Cru Murcian Lemon",
+          "brand": "Bombay Sapphire",
+          "volume": "700ML",
+          "rating": 4.3,
+          "price_inr": 4435,
+          "type": "Distilled",
+          "origin": "United Kingdom"
+        },
+        {
+          "name": "Roku Gin",
+          "brand": "Roku",
+          "volume": "700ML",
+          "rating": 4.8,
+          "price_inr": 4450,
+          "type": "Japanese",
+          "origin": "Japan"
+        },
+        {
+          "name": "Colonsay Gin",
+          "brand": "Colonsay",
+          "volume": "700ML",
+          "rating": 4.3,
+          "price_inr": 4590,
+          "type": "London Dry",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Gunpowder Irish Gin",
+          "brand": "Gunpowder",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 4890,
+          "type": "Flavored",
+          "origin": "Ireland"
+        },
+        {
+          "name": "Hendricks Neptunia Gin",
+          "brand": "Hendricks",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 4905,
+          "type": "Flavored",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Hendricks Flora Adora Gin",
+          "brand": "Hendricks",
+          "volume": "700ML",
+          "rating": 4.0,
+          "price_inr": 4905,
+          "type": "Flavored",
+          "origin": "United States"
+        },
+        {
+          "name": "Jodhpur Spicy",
+          "brand": "Jodhpur",
+          "volume": "700ML",
+          "rating": 4.2,
+          "price_inr": 5195,
+          "type": "Flavored",
+          "origin": "England"
+        },
+        {
+          "name": "Sip Smith Gin",
+          "brand": "Sipsmith",
+          "volume": "700ML",
+          "rating": 4.3,
+          "price_inr": 5485,
+          "type": "London Dry",
+          "origin": "England"
+        },
+        {
+          "name": "The Botanist Islay Dry Gin",
+          "brand": "Botanist",
+          "volume": "700ML",
+          "rating": 3.6,
+          "price_inr": 6320,
+          "type": "London Dry",
+          "origin": "Scotland"
+        },
+        {
+          "name": "44 Degree North Gin",
+          "brand": "44 Degree",
+          "volume": "500ML",
+          "rating": 4.1,
+          "price_inr": 11225,
+          "type": "London Dry",
+          "origin": "India"
+        }
+      ]
+    },
+    "rum": {
+      "name": "Rum",
+      "total_available": 308,
+      "url": "https://www.livcheers.com/delhi/category/rum",
+      "products": [
+        {
+          "name": "Old Monk 180Ml",
+          "brand": "Old Monk",
+          "volume": "180ML",
+          "rating": 4.5,
+          "price_inr": 105,
+          "type": "Aged",
+          "origin": "India"
+        },
+        {
+          "name": "Bacardi Premium + Lemonade",
+          "brand": "Bacardi",
+          "volume": "275ML",
+          "rating": 4.5,
+          "price_inr": 120,
+          "type": "Flavored",
+          "origin": "Puerto Rico"
+        },
+        {
+          "name": "Old Monk Gold Reserve Dark Rum",
+          "brand": "Old Monk",
+          "volume": "180ML",
+          "rating": 4.4,
+          "price_inr": 125,
+          "type": "Dark",
+          "origin": "India"
+        },
+        {
+          "name": "Old Monk 375Ml",
+          "brand": "Old Monk",
+          "volume": "375ML",
+          "rating": 4.6,
+          "price_inr": 205,
+          "type": "Aged",
+          "origin": "India"
+        },
+        {
+          "name": "Bacardi Limon Citrus",
+          "brand": "Bacardi",
+          "volume": "180ML",
+          "rating": 4.4,
+          "price_inr": 210,
+          "type": "White",
+          "origin": "India"
+        },
+        {
+          "name": "Old Fox Premium Jamaican Rum",
+          "brand": "Old Fox",
+          "volume": "750ML",
+          "rating": 4.3,
+          "price_inr": 400,
+          "type": "Dark",
+          "origin": "Jamaica"
+        },
+        {
+          "name": "Royal Bhutan Premium Classic Rum",
+          "brand": "Royal Bhutan",
+          "volume": "750ML",
+          "rating": 5.0,
+          "price_inr": 400,
+          "type": "Aged",
+          "origin": "Bhutan"
+        },
+        {
+          "name": "Moja Deluxe Rum The Legend Of Black",
+          "brand": "Moja",
+          "volume": "750ML",
+          "rating": 4.0,
+          "price_inr": 410,
+          "type": "Dark",
+          "origin": "India"
+        },
+        {
+          "name": "Old Monk XXX",
+          "brand": "Old Monk",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 410,
+          "type": "Aged",
+          "origin": "India"
+        },
+        {
+          "name": "Calenter Rum",
+          "brand": "Calenter",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 410,
+          "type": "White",
+          "origin": "India"
+        },
+        {
+          "name": "Jogger Superior Rum",
+          "brand": "Jogger",
+          "volume": "750ML",
+          "rating": 4.0,
+          "price_inr": 420,
+          "type": "Aged",
+          "origin": "India"
+        },
+        {
+          "name": "Beach House Xxx Premium Rum",
+          "brand": "Beach House",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 430,
+          "type": "Spiced",
+          "origin": "United States"
+        },
+        {
+          "name": "Bacardi Black",
+          "brand": "Bacardi",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 450,
+          "type": "Dark",
+          "origin": "India"
+        },
+        {
+          "name": "Kaptaan XXX Rum",
+          "brand": "Kaptaan",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 450,
+          "type": "White",
+          "origin": "India"
+        },
+        {
+          "name": "Commander N Chief Jamaican Gold Rum",
+          "brand": "Commander n Chief",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 450,
+          "type": "Gold",
+          "origin": "Jamaica"
+        },
+        {
+          "name": "Jolly Roger Premier Xxx Rum",
+          "brand": "Jolly Roger",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 450,
+          "type": "Spiced",
+          "origin": "India"
+        },
+        {
+          "name": "Old Monk Gold Reserve",
+          "brand": "Old Monk",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 500,
+          "type": "Aged",
+          "origin": "India"
+        },
+        {
+          "name": "1965 XXX Rum",
+          "brand": "1965 XXX",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 500,
+          "type": "White",
+          "origin": "India"
+        },
+        {
+          "name": "Bootz Dark Jamaica Rum",
+          "brand": "Bootz",
+          "volume": "750ML",
+          "rating": 4.9,
+          "price_inr": 500,
+          "type": "Dark",
+          "origin": "Jamaica"
+        },
+        {
+          "name": "Sikkim Gold Prize Rum",
+          "brand": "Sikkim",
+          "volume": "750ML",
+          "rating": 5.0,
+          "price_inr": 500,
+          "type": "Gold",
+          "origin": "India"
+        },
+        {
+          "name": "Old Monk White Rum",
+          "brand": "Old Monk",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 520,
+          "type": "White",
+          "origin": "India"
+        },
+        {
+          "name": "Old Monk Supreme",
+          "brand": "Old Monk",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 600,
+          "type": "Aged",
+          "origin": "India"
+        },
+        {
+          "name": "Bacardi Apple",
+          "brand": "Bacardi",
+          "volume": "750ML",
+          "rating": 4.3,
+          "price_inr": 750,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "Bacardi White Rum",
+          "brand": "Bacardi",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 750,
+          "type": "White",
+          "origin": "India"
+        },
+        {
+          "name": "Bacardi Limon",
+          "brand": "Bacardi",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 750,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "Bacardi Orange Dlx Original Rum",
+          "brand": "Bacardi",
+          "volume": "750ML",
+          "rating": 4.8,
+          "price_inr": 750,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "Very Old Vatted Old Monk Rum",
+          "brand": "Old Monk",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 790,
+          "type": "Aged",
+          "origin": "India"
+        },
+        {
+          "name": "Old Monk Coffee XO",
+          "brand": "Old Monk",
+          "volume": "750ML",
+          "rating": 4.0,
+          "price_inr": 850,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "Bacardi Mango Chilli Dlx Rum",
+          "brand": "Bacardi",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 850,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "Old Monk Amber Mellow & Matured Rum",
+          "brand": "Old Monk",
+          "volume": "750ML",
+          "rating": 4.1,
+          "price_inr": 850,
+          "type": "Aged",
+          "origin": "India"
+        },
+        {
+          "name": "Viva El Ron De Cuba White Rum",
+          "brand": "Viva El",
+          "volume": "700ML",
+          "rating": 4.1,
+          "price_inr": 1585,
+          "type": "White",
+          "origin": "Cuba"
+        },
+        {
+          "name": "Daku Gold Rum",
+          "brand": "Daku",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 1600,
+          "type": "Blended Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Camikara Rum Cask 3 Yrs Aged",
+          "brand": "Camikara",
+          "volume": "750ML",
+          "rating": 4.8,
+          "price_inr": 2000,
+          "type": "Aged",
+          "origin": "India"
+        },
+        {
+          "name": "Bacardi Anejo Cuatro 4 Year",
+          "brand": "Bacardi",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 2700,
+          "type": "Aged",
+          "origin": "Puerto Rico"
+        },
+        {
+          "name": "Ron Abuelo Anejol Rum",
+          "brand": "Ron Anejol",
+          "volume": "750ML",
+          "rating": 4.0,
+          "price_inr": 2950,
+          "type": "Aged",
+          "origin": "Panama"
+        },
+        {
+          "name": "Bacardi Ocho 8Yrs",
+          "brand": "Bacardi",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 3260,
+          "type": "Aged",
+          "origin": "Puerto Rico"
+        },
+        {
+          "name": "Flor De Cana",
+          "brand": "Flor De Cana",
+          "volume": "700ML",
+          "rating": 4.3,
+          "price_inr": 3285,
+          "type": "Aged",
+          "origin": "Nicaragua"
+        },
+        {
+          "name": "Flor De Cana Spresso",
+          "brand": "Flor De Cana",
+          "volume": "700ML",
+          "rating": 4.2,
+          "price_inr": 3555,
+          "type": "Flavored",
+          "origin": "Nicaragua"
+        },
+        {
+          "name": "The Kohinoor Reserve Indian Dark Rum",
+          "brand": "Kohinoor",
+          "volume": "750ML",
+          "rating": 4.0,
+          "price_inr": 3740,
+          "type": "Dark",
+          "origin": "India"
+        },
+        {
+          "name": "Ron Diplomatico Ambassador",
+          "brand": "Ron Diplomatico",
+          "volume": "700ML",
+          "rating": 4.3,
+          "price_inr": 5620,
+          "type": "White",
+          "origin": "Germany"
+        },
+        {
+          "name": "Bacardi Grand Reserva Diez 10 Year Rum",
+          "brand": "Bacardi",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 5700,
+          "type": "Aged",
+          "origin": "Puerto Rico"
+        },
+        {
+          "name": "El Ron Prohibido Rum",
+          "brand": "El Ron",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 6410,
+          "type": "Aged",
+          "origin": "Mexico"
+        },
+        {
+          "name": "Flor De Cana Centenario 12Y Rum",
+          "brand": "Flor De Cana",
+          "volume": "750ML",
+          "rating": 5.0,
+          "price_inr": 8440,
+          "type": "Aged",
+          "origin": "Panama"
+        }
+      ]
+    },
+    "vodka": {
+      "name": "Vodka",
+      "total_available": 424,
+      "url": "https://www.livcheers.com/delhi/category/vodka",
+      "products": [
+        {
+          "name": "Oasis London",
+          "brand": "Oasis London",
+          "volume": "180ML",
+          "rating": 4.4,
+          "price_inr": 135,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "Oasis London Green Apple Vodka",
+          "brand": "Oasis London",
+          "volume": "180ML",
+          "rating": 4.8,
+          "price_inr": 140,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "Oasis London Orange Vodka",
+          "brand": "Oasis London",
+          "volume": "180ML",
+          "rating": 4.5,
+          "price_inr": 140,
+          "type": "Flavored",
+          "origin": "India"
+        },
+        {
+          "name": "London High",
+          "brand": "London High",
+          "volume": "375ML",
+          "rating": 4.6,
+          "price_inr": 265,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "Party Special Blue Premium",
+          "brand": "Party Special",
+          "volume": "750ML",
+          "rating": 5.0,
+          "price_inr": 410,
+          "type": "Flavored",
+          "origin": "United States"
+        },
+        {
+          "name": "Titanium Triple Distilled Vodka",
+          "brand": "Titanium",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 480,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "White Fox Vodka",
+          "brand": "White Fox",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 490,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "One More Vodka",
+          "brand": "One More",
+          "volume": "750ML",
+          "rating": 4.3,
+          "price_inr": 510,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "V21 Vodka Original",
+          "brand": "V21",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 530,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "Magic Moment Vodka",
+          "brand": "Magic Moments",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 530,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "Smirnoff Vodka",
+          "brand": "Smirnoff",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 810,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "Magic Moment Dazzle Vodka",
+          "brand": "Magic Moments",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 1020,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "Green Mark Vodka",
+          "brand": "Green Mark",
+          "volume": "700ML",
+          "rating": 4.5,
+          "price_inr": 1055,
+          "type": "Plain",
+          "origin": "Russia"
+        },
+        {
+          "name": "Grey Goose 200ML",
+          "brand": "Grey Goose",
+          "volume": "200ML",
+          "rating": 4.4,
+          "price_inr": 1200,
+          "type": "Plain",
+          "origin": "France"
+        },
+        {
+          "name": "8848 Made In The Himalayas Vodka",
+          "brand": "8848 Himalayas",
+          "volume": "750ML",
+          "rating": 5.0,
+          "price_inr": 1200,
+          "type": "Plain",
+          "origin": "Nepal"
+        },
+        {
+          "name": "Rangeela Contemporary Indian Vodka",
+          "brand": "Rangeela",
+          "volume": "750ML",
+          "rating": 4.2,
+          "price_inr": 1600,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "Smoke Vodka Classic",
+          "brand": "Smoke",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 1600,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "Russian Standard",
+          "brand": "Russian",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 1760,
+          "type": "Plain",
+          "origin": "Russia"
+        },
+        {
+          "name": "Zubrowka Vodka",
+          "brand": "Zubrowka",
+          "volume": "700ML",
+          "rating": 4.3,
+          "price_inr": 1790,
+          "type": "Plain",
+          "origin": "Poland"
+        },
+        {
+          "name": "Stolichnaya",
+          "brand": "Stolichnaya",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 1970,
+          "type": "Plain",
+          "origin": "Russia"
+        },
+        {
+          "name": "Smoke Vodka Saffron",
+          "brand": "Smoke",
+          "volume": "750ML",
+          "rating": 4.3,
+          "price_inr": 2000,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "Russian Standard Gold",
+          "brand": "Russian",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 2100,
+          "type": "Plain",
+          "origin": "Russia"
+        },
+        {
+          "name": "Kashmyr Natural Vodka",
+          "brand": "Kashmyr",
+          "volume": "750ML",
+          "rating": 5.0,
+          "price_inr": 2800,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "Grey Goose Vodka",
+          "brand": "Grey Goose",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 3530,
+          "type": "Plain",
+          "origin": "France"
+        },
+        {
+          "name": "Russian Standard Platinum",
+          "brand": "Russian",
+          "volume": "700ML",
+          "rating": 4.5,
+          "price_inr": 3550,
+          "type": "Plain",
+          "origin": "Russia"
+        },
+        {
+          "name": "Belvedere Vodka",
+          "brand": "Belvedere",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 3780,
+          "type": "Plain",
+          "origin": "Poland"
+        },
+        {
+          "name": "Ciroc Snap Frost",
+          "brand": "Ciroc",
+          "volume": "750ML",
+          "rating": 4.1,
+          "price_inr": 3840,
+          "type": "Plain",
+          "origin": "France"
+        },
+        {
+          "name": "D'Yavol Vodka",
+          "brand": "Dyavol",
+          "volume": "750ML",
+          "rating": 4.3,
+          "price_inr": 3900,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "Tito Handmade Vodka",
+          "brand": "Titos",
+          "volume": "1000ML",
+          "rating": 4.3,
+          "price_inr": 4070,
+          "type": "Plain",
+          "origin": "United States"
+        },
+        {
+          "name": "Haku Vodka",
+          "brand": "Haku",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 4270,
+          "type": "Plain",
+          "origin": "Japan"
+        },
+        {
+          "name": "Mont Blanc Vodka",
+          "brand": "Mont Blanc",
+          "volume": "700ML",
+          "rating": 4.5,
+          "price_inr": 4900,
+          "type": "Plain",
+          "origin": "India"
+        },
+        {
+          "name": "Uluvka Vodka",
+          "brand": "Uluvka",
+          "volume": "700ML",
+          "rating": 4.3,
+          "price_inr": 5460,
+          "type": "Plain",
+          "origin": "Poland"
+        },
+        {
+          "name": "Roberto Cavalli Ultra Premium Vodka",
+          "brand": "Roberto Cavalli",
+          "volume": "750ML",
+          "rating": 4.3,
+          "price_inr": 6020,
+          "type": "Plain",
+          "origin": "Italy"
+        },
+        {
+          "name": "Beluga Noble",
+          "brand": "Beluga",
+          "volume": "700ML",
+          "rating": 4.4,
+          "price_inr": 8290,
+          "type": "Plain",
+          "origin": "Russia"
+        }
+      ]
+    },
+    "beers": {
+      "name": "Beers",
+      "total_available": 490,
+      "url": "https://www.livcheers.com/delhi/category/beers",
+      "products": [
+        {
+          "name": "Rockberg Prem Beer",
+          "brand": "Rockberg",
+          "volume": "330ML",
+          "rating": 3.1,
+          "price_inr": 70,
+          "type": "Strong Ale",
+          "origin": "India"
+        },
+        {
+          "name": "Simba Roar Edition Light Pint",
+          "brand": "Simba",
+          "volume": "330ML",
+          "rating": 4.5,
+          "price_inr": 90,
+          "type": "Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Druk Lager Premium Beer",
+          "brand": "Druk",
+          "volume": "330ML",
+          "rating": 5.0,
+          "price_inr": 90,
+          "type": "Lager",
+          "origin": "Bhutan"
+        },
+        {
+          "name": "Six Fields Brute For Fearless",
+          "brand": "Six Fields",
+          "volume": "330ML",
+          "rating": 5.0,
+          "price_inr": 100,
+          "type": "India Pale Ale (IPA)",
+          "origin": "India"
+        },
+        {
+          "name": "Tuborg Light Can",
+          "brand": "Tuborg",
+          "volume": "500ML",
+          "rating": 4.2,
+          "price_inr": 100,
+          "type": "Light Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Kingfisher Premium Lager Can",
+          "brand": "Kingfisher",
+          "volume": "500ML",
+          "rating": 4.5,
+          "price_inr": 105,
+          "type": "Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Kingfisher Strong Can",
+          "brand": "Kingfisher",
+          "volume": "500ML",
+          "rating": 4.3,
+          "price_inr": 105,
+          "type": "Strong Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Haywards 5000 Super Strong Beer",
+          "brand": "Haywards",
+          "volume": "500ML",
+          "rating": 4.4,
+          "price_inr": 105,
+          "type": "Strong Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Bira Boom Can",
+          "brand": "Bira",
+          "volume": "500ML",
+          "rating": 4.7,
+          "price_inr": 110,
+          "type": "Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Simba Strong Beer Can",
+          "brand": "Simba",
+          "volume": "500ML",
+          "rating": 4.5,
+          "price_inr": 110,
+          "type": "Strong Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Tuborg Strong Can",
+          "brand": "Tuborg",
+          "volume": "500ML",
+          "rating": 4.4,
+          "price_inr": 110,
+          "type": "Strong Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Bira 91 Light Low Calorie Lager",
+          "brand": "Bira",
+          "volume": "330ML",
+          "rating": 4.4,
+          "price_inr": 115,
+          "type": "Light Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Simba Stout Pint",
+          "brand": "Simba",
+          "volume": "330ML",
+          "rating": 4.2,
+          "price_inr": 120,
+          "type": "Stout",
+          "origin": "India"
+        },
+        {
+          "name": "Kingfisher Premium Malt Strong",
+          "brand": "Kingfisher",
+          "volume": "650ML",
+          "rating": 4.4,
+          "price_inr": 130,
+          "type": "Strong Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Kingfisher Ultra Can",
+          "brand": "Kingfisher",
+          "volume": "500ML",
+          "rating": 4.5,
+          "price_inr": 130,
+          "type": "Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Kingfisher Light",
+          "brand": "Kingfisher",
+          "volume": "650ML",
+          "rating": 4.4,
+          "price_inr": 130,
+          "type": "Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Bira Blonde Can",
+          "brand": "Bira",
+          "volume": "500ML",
+          "rating": 4.5,
+          "price_inr": 135,
+          "type": "Blonde Ale",
+          "origin": "India"
+        },
+        {
+          "name": "Budweiser Light Can",
+          "brand": "Budweiser",
+          "volume": "500ML",
+          "rating": 4.6,
+          "price_inr": 135,
+          "type": "Light Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Carlsberg Elephant Strong Can",
+          "brand": "Carlsberg",
+          "volume": "500ML",
+          "rating": 4.6,
+          "price_inr": 135,
+          "type": "Strong Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Budweiser Strong Can",
+          "brand": "Budweiser",
+          "volume": "500ML",
+          "rating": 4.5,
+          "price_inr": 140,
+          "type": "Strong Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Kingfisher Ultra Max Can",
+          "brand": "Kingfisher",
+          "volume": "500ML",
+          "rating": 4.6,
+          "price_inr": 140,
+          "type": "Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Godfather The Legendary Original Strong Beer",
+          "brand": "Godfather",
+          "volume": "650ML",
+          "rating": 4.5,
+          "price_inr": 140,
+          "type": "Strong Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Blue Moon Belgian Wheat Ale",
+          "brand": "Blue Moon",
+          "volume": "330ML",
+          "rating": 4.4,
+          "price_inr": 155,
+          "type": "Belgian Witbier",
+          "origin": "India"
+        },
+        {
+          "name": "Heineken Silver Malt Lager",
+          "brand": "Heineken",
+          "volume": "330ML",
+          "rating": 4.6,
+          "price_inr": 155,
+          "type": "Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Bira Gold Can",
+          "brand": "Bira",
+          "volume": "500ML",
+          "rating": 4.5,
+          "price_inr": 160,
+          "type": "Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Corona Extra",
+          "brand": "Corona",
+          "volume": "330ML",
+          "rating": 4.5,
+          "price_inr": 165,
+          "type": "Lager",
+          "origin": "Mexico"
+        },
+        {
+          "name": "Hoegaarden Witbier",
+          "brand": "Hoegaarden",
+          "volume": "330ML",
+          "rating": 4.4,
+          "price_inr": 165,
+          "type": "Witbier",
+          "origin": "India"
+        },
+        {
+          "name": "Kingfisher Ultra",
+          "brand": "Kingfisher",
+          "volume": "650ML",
+          "rating": 4.5,
+          "price_inr": 170,
+          "type": "Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Bira Blonde",
+          "brand": "Bira",
+          "volume": "650ML",
+          "rating": 4.4,
+          "price_inr": 175,
+          "type": "Blonde Ale",
+          "origin": "India"
+        },
+        {
+          "name": "Budweiser Light",
+          "brand": "Budweiser",
+          "volume": "650ML",
+          "rating": 4.5,
+          "price_inr": 175,
+          "type": "Light Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Kingfisher Ultra Max",
+          "brand": "Kingfisher",
+          "volume": "650ML",
+          "rating": 4.6,
+          "price_inr": 180,
+          "type": "Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Budweiser Magnum",
+          "brand": "Budweiser",
+          "volume": "650ML",
+          "rating": 4.7,
+          "price_inr": 190,
+          "type": "Strong Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Carlsberg Light",
+          "brand": "Carlsberg",
+          "volume": "650ML",
+          "rating": 4.6,
+          "price_inr": 190,
+          "type": "Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Carlsberg Elephant Strong",
+          "brand": "Carlsberg",
+          "volume": "650ML",
+          "rating": 4.6,
+          "price_inr": 190,
+          "type": "Strong Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Hoegaarden Can",
+          "brand": "Hoegaarden",
+          "volume": "500ML",
+          "rating": 4.5,
+          "price_inr": 200,
+          "type": "Witbier",
+          "origin": "India"
+        },
+        {
+          "name": "Corona Can",
+          "brand": "Corona",
+          "volume": "500ML",
+          "rating": 4.6,
+          "price_inr": 200,
+          "type": "Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Bira Gold",
+          "brand": "Bira",
+          "volume": "650ML",
+          "rating": 4.5,
+          "price_inr": 200,
+          "type": "Lager",
+          "origin": "India"
+        },
+        {
+          "name": "Erdinger Wheat",
+          "brand": "Erdinger",
+          "volume": "330ML",
+          "rating": 4.2,
+          "price_inr": 220,
+          "type": "Wheat Beer",
+          "origin": "Germany"
+        },
+        {
+          "name": "Estrella Damm Barcelona Lager Beer",
+          "brand": "Estrella",
+          "volume": "330ML",
+          "rating": 4.3,
+          "price_inr": 220,
+          "type": "Lager",
+          "origin": "Spain"
+        },
+        {
+          "name": "Singha Pint",
+          "brand": "Singha",
+          "volume": "330ML",
+          "rating": 4.5,
+          "price_inr": 225,
+          "type": "Lager",
+          "origin": "Thailand"
+        },
+        {
+          "name": "Chang Classic Beer",
+          "brand": "Chang",
+          "volume": "330ML",
+          "rating": 4.6,
+          "price_inr": 235,
+          "type": "Lager",
+          "origin": "Thailand"
+        },
+        {
+          "name": "Bira 91 Superfresh Natural White Beer",
+          "brand": "Bira",
+          "volume": "650ML",
+          "rating": 4.7,
+          "price_inr": 240,
+          "type": "Wheat Beer",
+          "origin": "India"
+        },
+        {
+          "name": "Kirin Ichiban",
+          "brand": "Kirin",
+          "volume": "330ML",
+          "rating": 4.6,
+          "price_inr": 250,
+          "type": "Lager",
+          "origin": "Japan"
+        },
+        {
+          "name": "Brewdog Punk Ipa",
+          "brand": "Brewdog",
+          "volume": "330ML",
+          "rating": 4.3,
+          "price_inr": 255,
+          "type": "India Pale Ale (IPA)",
+          "origin": "United Kingdom"
+        },
+        {
+          "name": "Brewdog Hazy Jane Can",
+          "brand": "Brewdog",
+          "volume": "330ML",
+          "rating": 4.4,
+          "price_inr": 265,
+          "type": "India Pale Ale (IPA)",
+          "origin": "United Kingdom"
+        },
+        {
+          "name": "Birra Moretti Beer",
+          "brand": "Birra Moretti",
+          "volume": "330ML",
+          "rating": 4.3,
+          "price_inr": 260,
+          "type": "Lager",
+          "origin": "Italy"
+        }
+      ]
+    },
+    "blended_scotch": {
+      "name": "Blended Scotch",
+      "total_available": 185,
+      "url": "https://www.livcheers.com/delhi/category/blended-scotch",
+      "products": [
+        {
+          "name": "William Lawsons Scotch",
+          "brand": "William Lawsons",
+          "volume": "180ML",
+          "rating": 4.5,
+          "price_inr": 350,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Dewars White Label",
+          "brand": "Dewars",
+          "volume": "180ML",
+          "rating": 4.0,
+          "price_inr": 405,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Brothers & Co Blended Whisky",
+          "brand": "Brothers & Co",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 600,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Cutty Sark Blended Scotch",
+          "brand": "Cutty Sark",
+          "volume": "375ML",
+          "rating": 5.0,
+          "price_inr": 775,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Old Durbar Blended Reserve",
+          "brand": "Old Durbar",
+          "volume": "750ML",
+          "rating": 5.0,
+          "price_inr": 1150,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Vat 69 Blended Scotch Whisky",
+          "brand": "Vat 69",
+          "volume": "750ML",
+          "rating": 5.0,
+          "price_inr": 1380,
+          "type": "Blended Scotch",
+          "origin": "United States"
+        },
+        {
+          "name": "The Famous Grouse",
+          "brand": "Famous Grouse",
+          "volume": "750ML",
+          "rating": 4.2,
+          "price_inr": 1500,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Teachers Highland Cream",
+          "brand": "Teachers",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 1550,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Scottish Leader Blended Scotch Whisky",
+          "brand": "Scottish Leader",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 1650,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Johnnie Walker Red Label",
+          "brand": "Johnnie Walker",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 1700,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "John Barr Reserve Blended Scotch",
+          "brand": "John Barr",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 1700,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Grants Triple Wood",
+          "brand": "Grants",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 1750,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Macroys Special Reserve Blended Scotch Whisky",
+          "brand": "Macroys",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 1780,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Highland Queen Blended Scotch Whisky",
+          "brand": "Highland Queen",
+          "volume": "700ML",
+          "rating": 4.5,
+          "price_inr": 1820,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Tamerlane",
+          "brand": "Tamerlane",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 1850,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Dewars Aged 8 Years",
+          "brand": "Dewars",
+          "volume": "700ML",
+          "rating": 4.5,
+          "price_inr": 2490,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Johnnie Walker Blonde",
+          "brand": "Johnnie Walker",
+          "volume": "700ML",
+          "rating": 4.6,
+          "price_inr": 2550,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "The Viscount Blend",
+          "brand": "Viscount",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 2700,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Dewars 12 Years",
+          "brand": "Dewars",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 3120,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Johnnie Walker Black Label",
+          "brand": "Johnnie Walker",
+          "volume": "750ML",
+          "rating": 4.8,
+          "price_inr": 3290,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Monkey Shoulder Whisky",
+          "brand": "Monkey Shoulder",
+          "volume": "700ML",
+          "rating": 4.5,
+          "price_inr": 3770,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Dewars 15 Year",
+          "brand": "Dewars",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 3930,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Black Bottle Blended Scotch Whisky",
+          "brand": "Black Bottle",
+          "volume": "700ML",
+          "rating": 4.3,
+          "price_inr": 3990,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Johnnie Walker Double Black",
+          "brand": "Johnnie Walker",
+          "volume": "750ML",
+          "rating": 4.8,
+          "price_inr": 4320,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Dewars 18 Yrs",
+          "brand": "Dewars",
+          "volume": "750ML",
+          "rating": 4.3,
+          "price_inr": 7100,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "D'Yavol Inception Blended Malt Scotch Whisky",
+          "brand": "Dyavol",
+          "volume": "750ML",
+          "rating": 4.1,
+          "price_inr": 7200,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Johnnie Walker Gold Reserve",
+          "brand": "Johnnie Walker",
+          "volume": "750ML",
+          "rating": 4.9,
+          "price_inr": 7650,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        },
+        {
+          "name": "Johnnie Walker Blue Label",
+          "brand": "Johnnie Walker",
+          "volume": "750ML",
+          "rating": 4.8,
+          "price_inr": 31760,
+          "type": "Blended Scotch",
+          "origin": "Scotland"
+        }
+      ]
+    },
+    "made_in_india_whisky": {
+      "name": "Made in India Whisky",
+      "total_available": 558,
+      "url": "https://www.livcheers.com/delhi/category/made-in-india-whisky",
+      "products": [
+        {
+          "name": "Discovery Elite Whisky",
+          "brand": "Discovery Elite",
+          "volume": "180ML",
+          "rating": 4.7,
+          "price_inr": 60,
+          "type": "Blended Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Episode Classic Whisky",
+          "brand": "Episode",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 310,
+          "type": "Blended Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Officers Choice Blue",
+          "brand": "Officers Choice",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 410,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Aristocrat Premium Classic Smooth Whisky",
+          "brand": "Aristocrat",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 410,
+          "type": "Blended Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Mcdowell No.1 Classic Blend Whisky",
+          "brand": "McDowells",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 420,
+          "type": "Blended Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Bagpiper Classic Whisky",
+          "brand": "Bagpiper",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 450,
+          "type": "Blended Indian",
+          "origin": "India"
+        },
+        {
+          "name": "ICONiQ White",
+          "brand": "ICONiQ White Whisky",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 450,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Amrut Prestige Blended Malt Whisky",
+          "brand": "Amrut",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 480,
+          "type": "Blended Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Royal Challenge Whisky",
+          "brand": "Royal Challenge",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 490,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "8PM Premium Black Whisky",
+          "brand": "8 Pm",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 500,
+          "type": "Blended Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Sterling Reserve B7",
+          "brand": "Sterling Reserve",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 500,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Oaksmith International Whisky",
+          "brand": "Oaksmith",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 560,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Golfers Shot",
+          "brand": "Golfers Shot",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 770,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Sterling Reserve B10",
+          "brand": "Sterling Reserve",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 800,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Mcdowell No1 Platinum",
+          "brand": "McDowells",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 810,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Rockford Classic",
+          "brand": "Rockford",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 830,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Oaksmith Gold Whisky",
+          "brand": "Oaksmith",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 840,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Antiquity Blue",
+          "brand": "Antiquity Blue",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 880,
+          "type": "Blended Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Rockford Reserve",
+          "brand": "Rockford",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 950,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Morpheus Luxury Whisky",
+          "brand": "Morpheus Whisky",
+          "volume": "750ML",
+          "rating": 4.9,
+          "price_inr": 1100,
+          "type": "Blended Indian",
+          "origin": "India"
+        },
+        {
+          "name": "William Lawson",
+          "brand": "William Lawsons",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 1400,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Vat 69",
+          "brand": "Vat 69",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 1460,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Jim Beam",
+          "brand": "Jim Beam",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 1540,
+          "type": "Bourbon",
+          "origin": "India"
+        },
+        {
+          "name": "Black & White",
+          "brand": "Black & White",
+          "volume": "750ML",
+          "rating": 4.8,
+          "price_inr": 1550,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Black Dog Black Centenary",
+          "brand": "Black Dog",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 1580,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Dewars White Label",
+          "brand": "Dewars",
+          "volume": "750ML",
+          "rating": 4.8,
+          "price_inr": 1620,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Soorahi Finest Blended Indian Whisky",
+          "brand": "Soorahi",
+          "volume": "750ML",
+          "rating": 4.8,
+          "price_inr": 1700,
+          "type": "Blended Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Teacher Reserve",
+          "brand": "Teachers",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 1800,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Woodburns Blended Indian Malt Whisky",
+          "brand": "Woodburns",
+          "volume": "750ML",
+          "rating": 4.6,
+          "price_inr": 1850,
+          "type": "Blended Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Teachers 50",
+          "brand": "Teachers",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 2030,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Black Dog Gold Reserve",
+          "brand": "Black Dog",
+          "volume": "750ML",
+          "rating": 4.8,
+          "price_inr": 2190,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Teacher Golden 12Yr",
+          "brand": "Teachers",
+          "volume": "750ML",
+          "rating": 4.5,
+          "price_inr": 2330,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "The Solan Gold",
+          "brand": "Solan Gold",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 3400,
+          "type": "Blended Indian",
+          "origin": "India"
+        },
+        {
+          "name": "Arthaus Collective Blended Malt",
+          "brand": "Arthaus Collective Blended Malt",
+          "volume": "750ML",
+          "rating": 4.7,
+          "price_inr": 3800,
+          "type": "Blended Scotch",
+          "origin": "India"
+        },
+        {
+          "name": "Sangam World Malt",
+          "brand": "Sangam",
+          "volume": "750ML",
+          "rating": 4.4,
+          "price_inr": 4280,
+          "type": "Blended Indian",
+          "origin": "India"
+        }
+      ]
+    }
+  }
+}
