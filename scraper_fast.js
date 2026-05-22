@@ -10,10 +10,10 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 
 const BASE_URL = 'https://www.livcheers.com';
-const CITY = 'delhi';
-const CONCURRENCY = 5; // 5 parallel tabs
-const OUTPUT_FILE = 'livcheers_delhi_full.json';
-const PROGRESS_FILE = 'scrape_progress.json';
+const CITY = process.argv[2] || 'delhi'; // Pass city as argument: node scraper_fast.js mumbai
+const CONCURRENCY = parseInt(process.argv[3]) || 5; // Optional concurrency: node scraper_fast.js delhi 8
+const OUTPUT_FILE = `livcheers_${CITY}_full.json`;
+const PROGRESS_FILE = `scrape_progress_${CITY}.json`;
 
 const CATEGORIES = [
   'single-malts', 'gin', 'rum', 'vodka', 'beers',
@@ -198,7 +198,7 @@ async function scrapeInParallel(context, urls, category, progress) {
 }
 
 async function main() {
-  console.log('🍺 Livcheers Delhi FAST Scraper (5x parallel)');
+  console.log(`🍺 Livcheers ${CITY.toUpperCase()} FAST Scraper (${CONCURRENCY}x parallel)`);
   console.log('==============================================\n');
 
   const progress = loadProgress();
