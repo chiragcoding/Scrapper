@@ -1,0 +1,50 @@
+{
+  "source": "https://www.temu.com",
+  "category": "Smart Watches",
+  "scraped_date": "2026-06-27T10:48:18.381Z",
+  "total_products": 4,
+  "products": [
+    {
+      "url": "https://www.temu.com/ca/-kids----watch-with-pedometer--wristband-vibrating-alarm-clock-step-counter-suitable-for-boys-girls-teens-men-women--required-g-606285768569508.html",
+      "product_id": "606285768569508",
+      "title": "Kids Watch With Pedometer Wristband Vibrating Alarm Clock Step Counter Suitable For Boys Girls Teens Men Women Required",
+      "price_text": "CA$12.32",
+      "price": 12.32,
+      "sold_count": "2",
+      "image_url": "https://img.kwcdn.com/product/fancy/6769cab9-ff50-4f89-8482-611c76fdb27e.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Smart Watches"
+    },
+    {
+      "url": "https://www.temu.com/ca/latest-led-display-square-multifunction-sports-watch-soft-silicone-strap-calorie-tracking-step-counter-timer-distance-measurement-vibration-alarm-ideal-for-school-outdoor-sports-camping-and-more-perfect-christmas-or-birthday-gift--g-606550831812196.html",
+      "product_id": "606550831812196",
+      "title": "Latest Led Display Square Multifunction Sports Watch Soft Silicone Strap Calorie Tracking Step Counter Timer Distance Measurement Vibration Alarm Ideal For School Outdoor Sports Camping And More Perfect Christmas Or Birthday Gift",
+      "price_text": "CA$13.65",
+      "price": 13.65,
+      "sold_count": "964",
+      "rating": 4.9,
+      "image_url": "https://img.kwcdn.com/product/fancy/1f729943-b7c7-47e6-ab49-e526692d510a.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Smart Watches"
+    },
+    {
+      "url": "https://www.temu.com/ca/2026-new--sports-watch-independent-use--required-ultra-long-standby-calorie-step-counting-timer-distance-vibration-alarm-best-gift-for-class-hiking-christmas-birthday-4pcs-inner-g-605998878194074.html",
+      "product_id": "605998878194074",
+      "title": "2026 New Sports Watch Independent Use Required Ultra Long Standby Calorie Step Counting Timer Distance Vibration Alarm Best Gift For Class Hiking Christmas Birthday 4pcs Inner",
+      "price_text": "CA$14.44",
+      "price": 14.44,
+      "sold_count": "40",
+      "image_url": "https://img.kwcdn.com/product/fancy/9a13bcc4-4fb9-47b9-a91f-908affc7b23b.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Smart Watches"
+    },
+    {
+      "url": "https://www.temu.com/ca/led-watch-suitable-for-school--screen-watch-suitable-for-students-g-601099725915697.html",
+      "product_id": "601099725915697",
+      "title": "LED Watch, Suitable for School Sports. Touch Screen Watch, Suitable for Students.",
+      "price_text": "CA$1.99",
+      "price": 1.99,
+      "sold_count": "11K+",
+      "rating": 4.6,
+      "image_url": "https://img.kwcdn.com/product/fancy/7ab1ed3a-502c-4140-a8b6-4b66b78b3460.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Smart Watches"
+    }
+  ]
+}

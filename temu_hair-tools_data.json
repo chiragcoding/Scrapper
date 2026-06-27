@@ -1,0 +1,430 @@
+{
+  "source": "https://www.temu.com",
+  "category": "Hair Tools",
+  "scraped_date": "2026-06-27T10:48:18.407Z",
+  "total_products": 40,
+  "products": [
+    {
+      "url": "https://www.temu.com/ca/wireless-straightening-brush-featuring--straightening-and-curling-functions--up-quickly-suitable-for-all-hair-types-with-heat-resistant-design-and-led--supports-usb-charging-and-has-an-auto-shut-off-function-g-606462147399983.html",
+      "product_id": "606462147399983",
+      "title": "Wireless Straightening Brush Featuring Straightening And Curling Functions Up Quickly Suitable For All Hair Types With Heat Resistant Design And Led Supports Usb Charging And Has An Auto Shut Off Function",
+      "price_text": "CA$13.90",
+      "price": 13.9,
+      "sold_count": "1.5K+",
+      "rating": 4.2,
+      "image_url": "https://img.kwcdn.com/product/fancy/5a453c3c-a28b-4b02-887a-3c6aa72ec1a1.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/5-in-1-hot-air-styler-brush-electric-hair-straightener-curling-iron-with-interchangeable-attachments-hot-air-brush-for-wet-or-dry-hair-hair-straightening-drying-curling-products-g-601103360034552.html",
+      "product_id": "601103360034552",
+      "title": "5-In-1 Hot Air Styler Brush – Electric Hair Straightener & Curling Iron with Interchangeable Attachments, Hot Air Brush for Wet Or Dry Hair, Hair Straightening Drying Curling Products",
+      "price_text": "CA$48.43",
+      "price": 48.43,
+      "sold_count": "4.1K+",
+      "rating": 4.7,
+      "image_url": "https://img.kwcdn.com/product/fancy/d599c8ae-8412-4912-b8a1-1fc63976953e.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/one-tool-endless-styles-dry---and-volumize-in-minutes-salon--blowouts-at-home-no-heat-damage-g-605513093863866.html",
+      "product_id": "605513093863866",
+      "title": "One Tool, Endless Styles. Dry, Straighten, Curl, And Volumize in Minutes. Salon-Worthy Blowouts at Home, No Heat Damage",
+      "price_text": "CA$34.13",
+      "price": 34.13,
+      "sold_count": "303",
+      "rating": 4.9,
+      "image_url": "https://img.kwcdn.com/product/fancy/4792a28e-6eeb-45ac-8f7b-b2b048d13d85.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/-5-in-1-hot-air-brush-hair-dryer-brush--hair-styler-blow-dryer-brush-multi-hair-styler-curling-straightening-brush-travel-dual--tool-volumizing-air-styler-multifunction-hair-styling-tool-g-606293821589479.html",
+      "product_id": "606293821589479",
+      "title": "5 In 1 Hot Air Brush Hair Dryer Brush Hair Styler Blow Dryer Brush Multi Hair Styler Curling Straightening Brush Travel Dual Tool Volumizing Air Styler Multifunction Hair Styling Tool",
+      "price_text": "CA$59.25",
+      "price": 59.25,
+      "image_url": "https://img.kwcdn.com/product/fancy/35e6eb3c-3ab0-44ca-a2bc-2ba2e25aa1b3.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/professional-hot-air-brush--hair-dryer-and-volumizing-styler-straightening-brush-4-in-1-multi-function-styler--smooth-frizz--1000w-easy-styling-black-and-pink-us-plug-with-leak-protection-g-605952858278991.html",
+      "product_id": "605952858278991",
+      "title": "Professional Hot Air Brush Hair Dryer And Volumizing Styler Straightening Brush 4 In 1 Multi Function Styler Smooth Frizz 1000w Easy Styling Black And Pink Us Plug With Leak Protection",
+      "price_text": "CA$30.66",
+      "price": 30.66,
+      "sold_count": "115",
+      "image_url": "https://img.kwcdn.com/product/fancy/c862cf07-5498-4d8d-a82c-6a43eacde24c.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/5-in-1-hair-dryer-brush-hair-styler-multifunctional-hot-air-brush-aistyler-800w-hot-air-styling-round-brush-hair-hot-brush-auto-hair-curler-straightener-curling-iron-thermal-brush-g-606562340950901.html",
+      "product_id": "606562340950901",
+      "title": "5-in-1 Hair Dryer Brush Hair Styler Multifunctional Hot Air Brush Aistyler 800W Hot Air Styling Round Brush Hair Hot Brush Auto Hair Curler Straightener Curling Iron Thermal Brush",
+      "price_text": "CA$46.76",
+      "price": 46.76,
+      "sold_count": "194",
+      "rating": 4.8,
+      "image_url": "https://img.kwcdn.com/product/fancy/71389ef4-ae14-45f6-a25f-b259b5ae67d6.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/--2-in-1-hair-curling-straightening-thermal-brush-with-thermostatic-control-fast-heating-suitable-for-wet-dry-use-ceramic-round-dual--styler-for-wet-dry-hair-curling-iron-for-travel-g-601102933201723.html",
+      "product_id": "601102933201723",
+      "title": "2 In 1 Hair Curling Straightening Thermal Brush With Thermostatic Control Fast Heating Suitable For Wet Dry Use Ceramic Round Dual Styler For Wet Dry Hair Curling Iron For Travel",
+      "price_text": "CA$25.65",
+      "price": 25.65,
+      "sold_count": "1.2K+",
+      "rating": 4.8,
+      "image_url": "https://img.kwcdn.com/product/fancy/49ab3911-b91a-433f-9937-7f1a3e574c85.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/straightener-3pcs-set-blue-quick-heating-kit-effortlessly-create-stylish-looks--grade-hair-tools--for-female-friends-mothers-and-wives-g-605933866420796.html",
+      "product_id": "605933866420796",
+      "title": "Straightener 3pcs Set - Blue Quick Heating Kit, Effortlessly Create Stylish Looks | Home Salon-Grade Hair Tools | The Perfect Gift for Female Friends, Mothers, And Wives",
+      "price_text": "CA$15.36",
+      "price": 15.36,
+      "sold_count": "49",
+      "rating": 4.6,
+      "image_url": "https://img.kwcdn.com/product/fancy/278c6274-80e3-4fe7-b9be-2468bb2700c9.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/1000w-hair-dryer-brush-4-in-1-blow-dry-brush-hot-air-brush-high--dryer-styling-tool-for-drying-straightening-curling-and-volumizing-frizz-reducing-for-all-hair-types-new-year-and-valentines-day-gift--g-601099645188169.html",
+      "product_id": "601099645188169",
+      "title": "1000w Hair Dryer Brush 4 In 1 Blow Dry Brush Hot Air Brush High Dryer Styling Tool For Drying Straightening Curling And Volumizing Frizz Reducing For All Hair Types New Year And Valentines Day Gift",
+      "price_text": "CA$33.37",
+      "price": 33.37,
+      "sold_count": "951",
+      "rating": 4.8,
+      "image_url": "https://img.kwcdn.com/product/fancy/a36cd89c-0e48-421e-8380-48c40e38681f.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/5-in-1-hot-air-brush-detachable-hair-hot-brush---wrap-styler-upgrade-hot-air-brush-curling-brush-iron-hair-styling-tools-for-curling-straightening-g-601103403074337.html",
+      "product_id": "601103403074337",
+      "title": "5-In-1 Hot Air Brush Detachable Hair Hot Brush Air Curler Air Curling Wrap Styler Upgrade Hot Air Brush Curling Brush Iron Hair Styling Tools for Curling Straightening",
+      "price_text": "CA$46.76",
+      "price": 46.76,
+      "sold_count": "640",
+      "rating": 4.5,
+      "image_url": "https://img.kwcdn.com/product/fancy/87ec8e30-ca4d-433e-a255-e66eb35181e0.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/portable-usb-rechargeable-hair-straightening-brush-comb-dual-straight--function-negative--anti--protection-wet-dry-use-18650-lithium-battery-compact-travel--for--outdoor-ideal-gift-g-601101557997399.html",
+      "product_id": "601101557997399",
+      "title": "Portable Usb Rechargeable Hair Straightening Brush Comb Dual Straight Function Negative Anti Protection Wet Dry Use 18650 Lithium Battery Compact Travel For Outdoor Ideal Gift",
+      "price_text": "CA$8.79",
+      "price": 8.79,
+      "sold_count": "7.5K+",
+      "rating": 4.2,
+      "image_url": "https://img.kwcdn.com/product/open/83cab6c6da60444b9d0c48b6236e24a4-goods.jpeg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/5in-1-hot-air-brush-detachable-hair-hot-brush---wrap-styler-upgrade-hot-air-brush-curling-brush-iron-hair-styling-tools-for-curling-straightening-g-601103194401510.html",
+      "product_id": "601103194401510",
+      "title": "5in 1 Hot Air Brush Detachable Hair Hot Brush Air Curler Air Curling Wrap Styler Upgrade Hot Air Brush Curling Brush Iron Hair Styling Tools for Curling Straightening",
+      "price_text": "CA$46.76",
+      "price": 46.76,
+      "sold_count": "1.1K+",
+      "rating": 4.8,
+      "image_url": "https://img.kwcdn.com/product/fancy/d7e378a9-7e5e-4bfe-9f72-03f85433b762.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/-5in-1-hot-air-styler-multi-functional-hair-air-brush--curler-for-auto-wrap-curling-straightening-voluming-g-601104764723995.html",
+      "product_id": "601104764723995",
+      "title": "UKLISS 5in 1 Hot Air Styler Multi-functional Hair Air Brush Hot Hair Curler for Auto-Wrap Curling Straightening Voluming",
+      "price_text": "CA$46.76",
+      "price": 46.76,
+      "sold_count": "71",
+      "image_url": "https://img.kwcdn.com/product/fancy/e8c97836-119b-46a1-aa03-2c9933bd43de.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/cordless-hair-straightening-brush-straight-and-curly-hair-dual--heating-suitable-for-all-hair-types-anti----usb-rechargeable-and-automatic--function-lightweight-and-portable-g-601104998323756.html",
+      "product_id": "601104998323756",
+      "title": "Cordless Hair Straightening Brush Straight And Curly Hair Dual Heating Suitable For All Hair Types Anti Usb Rechargeable And Automatic Function Lightweight And Portable",
+      "price_text": "CA$23.59",
+      "price": 23.59,
+      "sold_count": "40K+",
+      "rating": 4.5,
+      "image_url": "https://img.kwcdn.com/product/algo_check/auto/c330d60b1076d38c7864363a4938d60f1779204223089.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/stylef-hair-styler-5-in-1--blow-dryer-for-all-hair-types---dry-volumize-perfect-gift-for-women-mom-her-valentines-day-mothers-day-christmas--in-black-white-colors-g-606587372600421.html",
+      "product_id": "606587372600421",
+      "title": "Stylef Hair Styler 5 In 1 Blow Dryer For All Hair Types Dry Volumize Perfect Gift For Women Mom Her Valentines Day Mothers Day Christmas In Black White Colors",
+      "price_text": "CA$49.44",
+      "price": 49.44,
+      "sold_count": "107",
+      "rating": 4.3,
+      "image_url": "https://img.kwcdn.com/product/fancy/1860c9e2-1c45-4438-834c-be2fb7fab3cc.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/-with-leakage-protection-hot-air-brush-5-in-1-set-blow-dryer-comb-straight-hair-comb-curly-hair-comb-straight-and-curly-dual-use-non-damaging-long-lasting-styling-nozzle-blue-g-601103384774347.html",
+      "product_id": "601103384774347",
+      "title": "[US Standard with Leakage Protection] Hot Air Brush 5-In-1 Set Blow Dryer Comb Straight Hair Comb Curly Hair Comb Straight And Curly Dual-Use Non-Damaging Long-Lasting Styling Nozzle Blue",
+      "price_text": "CA$55.73",
+      "price": 55.73,
+      "sold_count": "213",
+      "rating": 4.7,
+      "image_url": "https://img.kwcdn.com/product/fancy/46fa94b9-3237-4d81-97a8-b87cd3463d79.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/multi-purpose-3in-1-rotating-hot-air-styler-detachable-replacement-attachments-3-heat-settings-plus-2-speed-controls-compact-household-salon-tool-g-605728110665649.html",
+      "product_id": "605728110665649",
+      "title": "Multi-purpose 3in 1 Rotating Hot Air Styler, Detachable Replacement Attachments, 3 Heat Settings Plus 2 Speed Controls, Compact Household Salon Tool",
+      "price_text": "CA$53.58",
+      "price": 53.58,
+      "sold_count": "41",
+      "image_url": "https://img.kwcdn.com/product/fancy/e805c7d4-7764-4827-b864-36d4878adf51.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/wireless-straightening-and-curling-brush-dual-use-for-straightening-and-curling-fast-heating-for-styling-suitable-for-all-hair-types-led--safe-anti--design-usb-rechargeable-with--off-function-g-605681251892794.html",
+      "product_id": "605681251892794",
+      "title": "Wireless Straightening And Curling Brush Dual Use For Straightening And Curling Fast Heating For Styling Suitable For All Hair Types Led Safe Anti Design Usb Rechargeable With Off Function",
+      "price_text": "CA$18.21",
+      "price": 18.21,
+      "sold_count": "22",
+      "image_url": "https://img.kwcdn.com/product/fancy/4619c5fb-7e20-4a02-8774-d30fbcab9b6c.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/2-in-1-wireless-mini-usb-straightener-curler--control-anti--large-battery-portable-charger-compatible-ideal-for-travel--g-606241812277077.html",
+      "product_id": "606241812277077",
+      "title": "2 In 1 Wireless Mini Usb Straightener Curler Control Anti Large Battery Portable Charger Compatible Ideal For Travel",
+      "price_text": "CA$22.63",
+      "price": 22.63,
+      "sold_count": "119",
+      "image_url": "https://img.kwcdn.com/product/fancy/9f9d0ba0-c74e-44a7-9cbe-9857166004f8.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/wireless-bangs-comb-dual-use-for-straight-and-curly-hair-rapid-heating-suitable-for-all-hair-types-anti----usb-rechargeable-and-automatic--function-lightweight-and-portable-g-605888416988122.html",
+      "product_id": "605888416988122",
+      "title": "Wireless Bangs Comb Dual Use For Straight And Curly Hair Rapid Heating Suitable For All Hair Types Anti Usb Rechargeable And Automatic Function Lightweight And Portable",
+      "price_text": "CA$13.21",
+      "price": 13.21,
+      "sold_count": "6K+",
+      "rating": 4.5,
+      "image_url": "https://img.kwcdn.com/product/fancy/163e9198-7739-446e-9a28-942af95ee488.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/air-styler-5in-1-hair-styler-with-blow-dryer-brush-hot-air-brush-hair-dryer-ing-iron-ing-brush-give-the-hair-volume---and-blow-dry-hair-g-601102809689965.html",
+      "product_id": "601102809689965",
+      "title": "Air Styler 5in 1 Hair Styler with Blow Dryer Brush Hot Air Brush Hair Dryer Curling Iron, Straightening Brush, Give the Hair Volume, Straighten, Curl and Blow Dry Hair",
+      "price_text": "CA$80.38",
+      "price": 80.38,
+      "sold_count": "1.1K+",
+      "rating": 4.7,
+      "image_url": "https://img.kwcdn.com/product/fancy/14cb77e5-cb6a-41de-b44f-09ff7662b36c.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/1-in-1-hair-straightening-brush-comb-with-dual-straight--function-negative--usb-rechargeable-hair-styler-wet-dry-use-anti--protection-compact-travel--with-ergonomic-handle--18650-lithium-battery-powered-for--outdoor-ideal-gift-for-women-men-compatible-with-usb-c-charging-g-601100401104791.html",
+      "product_id": "601100401104791",
+      "title": "1 In 1 Hair Straightening Brush Comb With Dual Straight Function Negative Usb Rechargeable Hair Styler Wet Dry Use Anti Protection Compact Travel With Ergonomic Handle 18650 Lithium Battery Powered For Outdoor Ideal Gift For Women Men Compatible With Usb C Charging",
+      "price_text": "CA$9.37",
+      "price": 9.37,
+      "sold_count": "31K+",
+      "rating": 4.3,
+      "image_url": "https://img.kwcdn.com/product/fancy/01c38e01-e1dc-4ba0-98e4-eaa2eda49147.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/-5in-1-detachable-blow-dryer-brush--hair-care-auto-curling-fast-drying-straightening-volumizing-all-hair-types-g-606334623790837.html",
+      "product_id": "606334623790837",
+      "title": "Upgraded 5in 1 Detachable Blow Dryer Brush, Ionic Hair Care, Auto Curling, Fast Drying, Straightening Volumizing, All Hair Types",
+      "price_text": "CA$133.63",
+      "price": 133.63,
+      "image_url": "https://img.kwcdn.com/product/fancy/c6dfc7cd-6405-465d-9e99-d7b57ae0f77a.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/-5-in-1-high-quality-electric-hot-air-styling-comb-60-000-rpm-high--dryer-round-hair-dryer-multifunctional-straightener-and--rod-hair-straightener-with-diffuser-attachment-quick-styling-tool-g-606384754141989.html",
+      "product_id": "606384754141989",
+      "title": "5 In 1 High Quality Electric Hot Air Styling Comb 60 000 Rpm High Dryer Round Hair Dryer Multifunctional Straightener And Rod Hair Straightener With Diffuser Attachment Quick Styling Tool",
+      "price_text": "CA$49.44",
+      "price": 49.44,
+      "sold_count": "54",
+      "image_url": "https://img.kwcdn.com/product/fancy/bd169b32-28a2-43be-96d4-600149e86eac.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/-5-in-1-hot-air-brush-all-in--tool-for-blow-drying-curling-straightening-volume-and-smoothing-ceramic-coating-frizz-adjustable-heat-for-fine-thick-hair--time-vs-multiple-tools-g-601103584787646.html",
+      "product_id": "601103584787646",
+      "title": "5 In 1 Hot Air Brush All In Tool For Blow Drying Curling Straightening Volume And Smoothing Ceramic Coating Frizz Adjustable Heat For Fine Thick Hair Time Vs Multiple Tools",
+      "price_text": "CA$58.89",
+      "price": 58.89,
+      "sold_count": "130",
+      "image_url": "https://img.kwcdn.com/product/fancy/33807afe-6e4e-45d1-a25c-a108279e5c21.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/7-in-1-hot-air-brush-blow-dryer-brush--hot-air-brush-hair-curler-hair-straightener-magic-hair-curler-g-606555026125184.html",
+      "product_id": "606555026125184",
+      "title": "7 in 1 Hot Air Brush, Blow Dryer Brush Ionic Hot Air Brush, Hair Curler Hair Straightener Magic Hair Curler",
+      "price_text": "CA$107.33",
+      "price": 107.33,
+      "sold_count": "27",
+      "image_url": "https://img.kwcdn.com/product/fancy/3293d170-f8d6-4e20-9a1b-b6e3e57ac2b5.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/-straight-hair-comb-styling-comb-1-comb-straight-hair-clamp-board-straightener-home-straightener-home-multifunctional-hair-styling-tool-straight-hair-artifact-fluffy-hair-care---drying-anti-static--g-601104058945536.html",
+      "product_id": "601104058945536",
+      "title": "Straight Hair Comb Styling Comb 1 Comb Straight Hair Clamp Board Straightener Home Straightener Home Multifunctional Hair Styling Tool Straight Hair Artifact Fluffy Hair Care Drying Anti Static",
+      "price_text": "CA$16.49",
+      "price": 16.49,
+      "sold_count": "197",
+      "rating": 4.8,
+      "image_url": "https://img.kwcdn.com/product/fancy/bc7df519-4a38-4015-873d-5b718ed38487.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/-hot-air-styling-brush-electric-hair-straightener-and-curling-iron-with-interchangeable-attachments-g-601105536882329.html",
+      "product_id": "601105536882329",
+      "title": "Five-in-One Hot Air Styling Brush | Electric Hair Straightener and Curling Iron with Interchangeable Attachments",
+      "price_text": "CA$51.71",
+      "price": 51.71,
+      "sold_count": "79",
+      "rating": 3.7,
+      "image_url": "https://img.kwcdn.com/product/fancy/e7e2fc8e-86d2-48aa-8841-13057a56dffe.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/portable-usb-rechargeable-hair-straightening-brush-comb-dual-straight--function-negative--anti--protection-wet-dry-use-18650-lithium-battery-compact-travel--for--outdoor-ideal-gift-g-601101521483802.html",
+      "product_id": "601101521483802",
+      "title": "Portable Usb Rechargeable Hair Straightening Brush Comb Dual Straight Function Negative Anti Protection Wet Dry Use 18650 Lithium Battery Compact Travel For Outdoor Ideal Gift",
+      "price_text": "CA$8.79",
+      "price": 8.79,
+      "sold_count": "18K+",
+      "rating": 4.3,
+      "image_url": "https://img.kwcdn.com/product/fancy/6f374bc7-7cc7-4746-8ec5-d8257d12d180.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/dry-and-wet-straight-hair-curling-copper-comb-bangs-straight-hair-electric-heating-curling-comb-hair-comb-g-601104367751124.html",
+      "product_id": "601104367751124",
+      "title": "Dry And Wet Straight Hair Curling Copper Comb Bangs Straight Hair Electric Heating Curling Comb Hair Comb",
+      "price_text": "CA$13.03",
+      "price": 13.03,
+      "image_url": "https://img.kwcdn.com/product/fancy/7a97b321-7d6f-48f1-bea7-930d9b6e5f32.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/wireless-heated-styling-comb2-in-1-curling-straightening-portable-for-travel-anti--design-type-c-fast-charging-high-capacity-battery-led-display-suitable-for-home-and-travel-professional-styling-tool-womens-hair-styling-tool-g-601105023209208.html",
+      "product_id": "601105023209208",
+      "title": "Wireless Heated Styling Comb2 In 1 Curling Straightening Portable For Travel Anti Design Type C Fast Charging High Capacity Battery Led Display Suitable For Home And Travel Professional Styling Tool Womens Hair Styling Tool",
+      "price_text": "CA$13.76",
+      "price": 13.76,
+      "sold_count": "23K+",
+      "rating": 4.4,
+      "image_url": "https://img.kwcdn.com/product/fancy/22412e06-ee79-43ae-956c-44085c179523.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/-3-in-1--curling-iron-straightener-professional-curling-wand-heating-styling-brush-anti--hot-brush-curling-stick-christmas-gift-g-601099828619410.html",
+      "product_id": "601099828619410",
+      "title": "[US Spec] 3-In-1 Ionic Curling Iron Straightener Professional Curling Wand Heating Styling Brush Anti-Scald Hot Brush Curling Stick, Christmas Gift",
+      "price_text": "CA$24.68",
+      "price": 24.68,
+      "sold_count": "4.8K+",
+      "rating": 4.6,
+      "image_url": "https://img.kwcdn.com/product/fancy/1be14a1a-d024-4e64-a6e4-07d09a056c17.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/-5-in-1-hot-air-brush-automatic-curling-air-styling-comb--with-leakage-protection-g-601103307367456.html",
+      "product_id": "601103307367456",
+      "title": "UKLISS 5-in-1 Hot Air Brush Automatic Curling Air Styling Comb, US Standard with Leakage Protection",
+      "price_text": "CA$46.76",
+      "price": 46.76,
+      "sold_count": "290",
+      "rating": 4.6,
+      "image_url": "https://img.kwcdn.com/product/fancy/1768dea4-7dc8-49d9-963d-205f2cef1919.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/5in-1-hot-brush-hair-styler--brush-mutifunctional-hot-air-brush-hair-straightener-curling-iron-wand-electric-hair-curler-hair-styling-brush-g-601102810888360.html",
+      "product_id": "601102810888360",
+      "title": "5in 1 Hot Brush Hair Styler Hot Hair Brush Mutifunctional Hot Air Brush Hair Straightener Curling Iron Wand Electric Hair Curler Hair Styling Brush",
+      "price_text": "CA$48.39",
+      "price": 48.39,
+      "sold_count": "2.8K+",
+      "rating": 4.7,
+      "image_url": "https://img.kwcdn.com/product/fancy/4894e363-d2a6-46f5-8170-3f9368ae0c97.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/the--5-in-1-multifunctional-hot-air-brush-serves-as-a-hair-dryer-styling-tool-and-more-it-dries-quickly-and-functions-as-a-curling-iron-straightener-and-automatic-curling-device-g-606119086933968.html",
+      "product_id": "606119086933968",
+      "title": "The STYLEFI 5-In-1 Multifunctional Hot Air Brush Serves As a Hair Dryer, Styling Tool, And More. It Dries Quickly And Functions As a Curling Iron, Straightener, And Automatic Curling Device",
+      "price_text": "CA$79.58",
+      "price": 79.58,
+      "sold_count": "16",
+      "image_url": "https://img.kwcdn.com/product/fancy/b4e7a821-6d5c-49ce-a96e-d9f89c6adc98.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/6-in-1--hot-air-brush-dryer-straightener-volumizer-for-curly-color-treated-on-the-go-styling-g-605532152777172.html",
+      "product_id": "605532152777172",
+      "title": "6-In-1 Ionic Hot Air Brush Dryer – Straightener Volumizer for Curly Color-Treated On-The-Go Styling",
+      "price_text": "CA$81.10",
+      "price": 81.1,
+      "sold_count": "24",
+      "image_url": "https://img.kwcdn.com/product/fancy/38eea06d-5ba0-4827-83fe-1729ef0e3c16.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/multifunctional-hair-straightener-brush-curling-iron-easy-design-4-level-temperature-adjustment-suitable-for-straight-and-curly-hair-styling-fast-heating-led-display-usb-charging-g-605513832060091.html",
+      "product_id": "605513832060091",
+      "title": "Multifunctional Hair Straightener Brush, Curling Iron, Easy Design, 4-Level Temperature Adjustment, Suitable for Straight And Curly Hair Styling, Fast Heating, LED Display, USB Charging",
+      "price_text": "CA$20.68",
+      "price": 20.68,
+      "sold_count": "90K+",
+      "rating": 4.5,
+      "image_url": "https://img.kwcdn.com/product/fancy/ede6432c-b715-4d30-9757-d012b68e6637.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/-auto-curler-28mm--4-temperature---and-sensor-auto-shut-off-for-safety-g-601099522026361.html",
+      "product_id": "601099522026361",
+      "title": "Genai Auto Curler: 28mm Barrel, 4 Temperature Modes, Smart Timer and Sensor, Auto Shut-off for Safety",
+      "price_text": "CA$19.36",
+      "price": 19.36,
+      "sold_count": "59K+",
+      "rating": 4.7,
+      "image_url": "https://img.kwcdn.com/product/Fancyalgo/VirtualModelMatting/f93b5843345ac82d829513c79d8d2a84.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/ceramic-hair-curler-heated-round-brush-all-in-one-thermal-brush-g-601103362904364.html",
+      "product_id": "601103362904364",
+      "title": "Ceramic Hair Curler, Heated Round Brush, All In One Thermal Brush",
+      "price_text": "CA$21.33",
+      "price": 21.33,
+      "sold_count": "1.7K+",
+      "rating": 4.7,
+      "image_url": "https://img.kwcdn.com/product/fancy/144ac575-5ca2-46a9-81b6-1027eb4cfa7f.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    },
+    {
+      "url": "https://www.temu.com/ca/us-plug-curling-brush-lcd-curling-iron-hair-friendly-roller-brush-electric-straightening-and-curling-comb-dual-use-curling-styler-suitable-as-a-gift-for-girlfriend-or-mother-g-601103833676725.html",
+      "product_id": "601103833676725",
+      "title": "US Plug Curling Brush, LCD Curling Iron, Hair-Friendly Roller Brush, Electric Straightening and Curling Comb, Dual-Use Curling Styler, Suitable as a Gift for Girlfriend or Mother",
+      "price_text": "CA$23.42",
+      "price": 23.42,
+      "image_url": "https://img.kwcdn.com/product/fancy/c5e728e4-4d1a-477c-a71a-8180bff24612.jpg?imageView2/2/w/150/q/50/format/avif%7CimageVqr/2",
+      "source": "Hair Tools"
+    }
+  ]
+}
